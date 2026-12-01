@@ -96,7 +96,6 @@ Write a Java program to determine whether each number in a given array is positi
     - Expected Output: JAVA
      */
     System.out.println("find the shortest word in a given array of strings");
-    System.out.println("find the shortest word in a given array of strings");
     ArrayList<String> words = new ArrayList<>();
     words.add("Tuwaiq");
     words.add("Bootcamp");
